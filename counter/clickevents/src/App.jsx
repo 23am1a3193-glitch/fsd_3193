@@ -16,7 +16,7 @@ function App() {
         <h3>{message}</h3>
         <button onClick={hiievent}>sayhii</button>
         <button onClick={byeevent}>bye</button>
-        
+        <button onClick={helloevent}>hello</button>
       </div>
       
     </>
